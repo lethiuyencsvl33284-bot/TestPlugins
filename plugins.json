@@ -1,0 +1,45 @@
+[
+    {
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
+        "fileHash": "sha256-56d68e18a5f417ce9dd15bede08ceb4c71cb6924f4dab5a1450101b134ea3a93",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/lethiuyencsvl33284-bot/TestPlugins",
+        "fileSize": 7368,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cloudburst",
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "ExampleProvider",
+        "description": "Lorem ipsum",
+        "url": "https://raw.githubusercontent.com/lethiuyencsvl33284-bot/TestPlugins/builds/ExampleProvider.cs3",
+        "name": "ExampleProvider"
+    },
+    {
+        "iconUrl": "https://phim.nguonc.com/favicon.ico",
+        "fileHash": "sha256-41e5e4850787393eb8daa12e1522f24d8e7549aed3e9784be43e8d3f96d2e523",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/lethiuyencsvl33284-bot/TestPlugins",
+        "fileSize": 28873,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "lethiuyencsvl33284-bot"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "NguonCProvider",
+        "description": "NguonC API provider",
+        "url": "https://raw.githubusercontent.com/lethiuyencsvl33284-bot/TestPlugins/builds/NguonCProvider.cs3",
+        "name": "NguonCProvider"
+    }
+]
