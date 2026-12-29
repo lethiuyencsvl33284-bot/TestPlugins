@@ -22,10 +22,9 @@
     },
     {
         "iconUrl": "https://phim.nguonc.com/favicon.ico",
-        "fileHash": "sha256-41e5e4850787393eb8daa12e1522f24d8e7549aed3e9784be43e8d3f96d2e523",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/lethiuyencsvl33284-bot/TestPlugins",
-        "fileSize": 28873,
+        "fileSize": 244756,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -36,7 +35,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 28,
         "internalName": "NguonCProvider",
         "description": "NguonC API provider",
         "url": "https://raw.githubusercontent.com/lethiuyencsvl33284-bot/TestPlugins/builds/NguonCProvider.cs3",
